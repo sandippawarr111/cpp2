@@ -1,0 +1,362 @@
+﻿PRN no.= 250843420047
+Name = Sandip Shankar Pawar
+EmailId = sandippawar1514@gmail.com
+
+
+
+
+1) Dog's Age Calculator
+code:
+
+
+
+
+#include <iostream>
+using namespace std;
+
+
+
+
+int main() {
+    
+    int humanYears;
+    double dogYears;
+
+
+
+
+    cout << "Enter your dog's age in human years: ";
+    cin >> humanYears;
+    if (humanYears <= 2) {
+        dogYears = humanYears * 10.5;
+    } else {
+        dogYears = 21 + (humanYears - 2) * 4;
+    }
+    cout << "dog's age in dog years is: " << dogYears << " years." ;
+}
+
+
+
+
+2) Season Detector
+code:
+
+
+
+
+#include <iostream>
+using namespace std;
+
+
+
+
+int main() {
+    int month;
+    int day;
+    string season;
+
+
+
+
+    cout << "Enter month (1-12): ";
+    cin >> month;
+
+
+
+
+    cout << "Enter day (1-31): ";
+    cin >> day;
+
+
+
+
+    if ((month == 12 && day >= 21) || month == 1 || month == 2 || (month == 3 && day <= 19)) {
+        season = "Winter";
+    } 
+    else if ((month == 3 && day >= 20) || month == 4 || month == 5 || (month == 6 && day <= 20)) {
+        season = "Spring";
+    } 
+    else if ((month == 6 && day >= 21) || month == 7 || month == 8 || (month == 9 && day <= 21)) {
+        season = "Summer";
+    } 
+    else if ((month == 9 && day >= 22) || month == 10 || month == 11 || (month == 12 && day <= 20)) {
+        season = "Autumn";
+    } 
+    else {
+        season = "Invalid date";
+    }
+
+
+
+
+    cout << "\nSeason: " << season ;
+}
+
+
+
+
+3) Astrological Sign Finder
+code:
+
+
+
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+
+
+
+int main() {
+    int day;
+    string month;
+
+
+
+
+    cout << "Enter day of birth: ";
+    cin >> day;
+
+
+
+
+    cout << "Enter month of birth: ";
+    cin >> month;
+
+
+
+
+    if (month == "january") {
+        if (day <= 19)
+            cout << "Capricorn";
+        else
+            cout << "Aquarius";
+    }else if (month == "february") {
+        if (day <= 18)
+            cout << "Aquarius";
+        else
+            cout << "Pisces";
+    }else if (month == "march") {
+        if (day <= 20)
+            cout << "Pisces";
+        else
+            cout << "Aries";
+    }else if (month == "april") {
+        if (day <= 19)
+            cout << "Aries";
+        else
+            cout << "Taurus";
+    }else if (month == "may") {
+        if (day <= 20)
+            cout << "Taurus";
+        else
+            cout << "Gemini";
+    }else if (month == "june") {
+        if (day <= 20)
+            cout << "Gemini";
+        else
+            cout << "Cancer";
+    }else if (month == "july") {
+        if (day <= 22)
+            cout << "Cancer";
+        else
+            cout << "Leo";
+    }else if (month == "august") {
+        if (day <= 22)
+            cout << "Leo";
+        else
+            cout << "Virgo";
+    }else if (month == "september") {
+        if (day <= 22)
+            cout << "Virgo";
+        else
+            cout << "Libra";
+    }else if (month == "october") {
+        if (day <= 22)
+            cout << "Libra";
+        else
+            cout << "Scorpio";
+    }else if (month == "november") {
+        if (day <= 21)
+            cout << "Scorpio";
+        else
+            cout << "Sagittarius";
+    }else if (month == "december") {
+        if (day <= 21)
+            cout << "Sagittarius";
+        else
+            cout << "Capricorn";
+    }
+    else {
+        cout << "Invalid month entered.\n";
+    }
+
+
+
+
+}
+
+
+
+
+4)Divisible by 7, multiple of 5
+code:
+
+
+
+
+#include <iostream>
+using namespace std;
+
+
+
+
+int main() {
+    for (int num = 1500; num <= 2700; num++) {
+        if (num % 7 == 0 && num % 5 == 0) {
+            cout << num << " ";
+        }
+    }
+}
+
+
+
+
+5) Count Even And Odd Number
+Code:
+
+
+
+
+#include <iostream>
+using namespace std;
+
+
+
+
+int main() {
+    int numbers, evenCount = 0, oddCount = 0;
+         cout << "Enter numbers: ";
+
+
+
+
+    while (true) {
+        cin >> numbers;
+                if (numbers < 0) {
+            break;
+                }
+        if (numbers % 2 == 0) {
+            evenCount++;
+        } else {
+            oddCount++;
+        }
+    }
+
+
+
+
+    cout << "Number of even numbers: " << evenCount;
+    cout << "Number of odd numbers: " << oddCount;
+
+
+
+
+}
+
+
+
+
+6)Skip Number with Continue
+code:
+
+
+
+
+#include <iostream>
+using namespace std;
+
+
+
+
+int main() {
+        int i;
+    for (i = 0;i <= 6;i++) {
+        if (i == 3 || i == 6) {
+            continue; 
+        }
+        cout << i << " ";
+    }
+}
+ 
+7)FizzBuzz Challenge
+code:
+
+
+
+
+#include <iostream>
+using namespace std;
+
+
+
+
+int main() {
+    int num = 1;
+
+
+
+
+    while (num <= 50) {
+        if (num % 3 == 0 && num % 5 == 0) {
+            cout << "FizzBuzz";
+        } 
+        else if (num % 3 == 0) {
+            cout << "Fizz";
+        } 
+        else if (num % 5 == 0) {
+            cout << "Buzz";
+        } 
+        else {
+            cout << num;
+        }
+        cout << endl;
+        num++;
+    }
+ 
+}
+
+
+
+
+8)Even-Digit Numbers
+code:
+
+
+
+
+#include <iostream>
+using namespace std;
+
+
+
+
+int main() {
+    for (int num = 100; num <= 400; num++) {
+        int d1 = num / 100;        
+        int d2 = (num / 10) % 10;  
+        int d3 = num % 10;         
+
+
+
+
+        if (d1 % 2 == 0 && d2 % 2 == 0 && d3 % 2 == 0) {
+            cout << num << " ";
+        }
+    }
+
+
+
+
+}
